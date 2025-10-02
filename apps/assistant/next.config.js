@@ -1,20 +1,24 @@
-//@ts-check
-
-// eslint-disable-next-line @typescript-eslint/no-var-requires
+// apps/assistant/next.config.js
 const { composePlugins, withNx } = require('@nx/next');
 
 /**
  * @type {import('@nx/next/plugins/with-nx').WithNxOptions}
  **/
 const nextConfig = {
-  // Use this to set Nx-specific options
-  // See: https://nx.dev/recipes/next/next-config-setup
-  nx: {},
+    transpilePackages: [
+        '@iauti/core-ui', 
+        '@iauti/graphql-client',
+        '@iauti/core-logic',
+        '@iauti/theming'
+    ],
+    
+    nx: {
+        svgr: false,
+    },
 };
 
 const plugins = [
-  // Add more Next.js plugins to this list if needed.
-  withNx,
+    withNx,
 ];
 
 module.exports = composePlugins(...plugins)(nextConfig);

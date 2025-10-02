@@ -5,6 +5,18 @@
   "references": [
     {
       "path": "./apps/assistant"
+    },
+    {
+      "path": "./packages/core-ui"
+    },
+    {
+      "path": "./packages/theming"
+    },
+    {
+      "path": "./packages/graphql-client"
+    },
+    {
+      "path": "./packages/core-logic"
     }
   ]
 }

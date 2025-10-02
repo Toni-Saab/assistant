@@ -5,6 +5,14 @@
   "dependencies": {
     "next": "~15.2.4",
     "react": "19.0.0",
-    "react-dom": "19.0.0"
+    "react-dom": "19.0.0",
+    
+    "@apollo/client": "^3.10.0",
+    "graphql": "^16.8.1",
+    "tslib": "^2.3.0",
+
+    "@iauti/core-ui": "file:../../packages/core-ui", 
+    "@iauti/core-logic": "file:../../packages/core-logic", 
+    "@iauti/graphql-client": "file:../../packages/graphql-client"
   }
 }
