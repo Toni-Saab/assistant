@@ -4,19 +4,22 @@
   "files": [],
   "references": [
     {
-      "path": "./apps/assistant"
+      "path": "./apps/chat-assistant"
     },
     {
-      "path": "./packages/core-ui"
+      "path": "./packages/chat-ui"
     },
     {
-      "path": "./packages/theming"
+      "path": "./packages/store"
     },
     {
-      "path": "./packages/graphql-client"
+      "path": "./packages/data-access"
     },
     {
-      "path": "./packages/core-logic"
+      "path": "./packages/tailwind-preset"
+    },
+    {
+      "path": "./packages/utils"
     }
   ]
 }

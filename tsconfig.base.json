@@ -1,12 +1,8 @@
 {
-  "compileOnSave": false,
   "compilerOptions": {
-    "rootDir": ".",
-    "sourceMap": true,
-    "declaration": true,
-    "declarationMap": true,
-    "inlineSources": false,
     "composite": true,
+    "declarationMap": true,
+    "emitDeclarationOnly": true,
     "importHelpers": true,
     "isolatedModules": true,
     "lib": ["es2022", "dom"],
@@ -20,14 +16,14 @@
     "skipLibCheck": true,
     "strict": true,
     "target": "es2022",
-    "customConditions": ["@iauti/source"],
     "baseUrl": ".",
+    "customConditions": ["@event-bot/source"],
     "paths": {
-      "@iauti/core-logic": ["packages/core-logic/src/index.ts"],
-      "@iauti/core-ui": ["packages/core-ui/src/index.ts"],
-      "@iauti/graphql-client": ["packages/graphql-client/src/index.ts"],
-      "@iauti/theming": ["packages/theming/src/index.ts"]
-    }
-  },
-  "exclude": ["node_modules", "tmp"]
+      "@event-bot/chat-ui": ["packages/chat-ui/src/index.ts"],
+      "@event-bot/data-access": ["packages/data-access/src/index.ts"],
+      "@event-bot/store": ["packages/store/src/index.ts"],
+      "@event-bot/tailwind-preset": ["packages/tailwind-preset/src/index.ts"]
+    },
+    "types": ["node", "react", "react-dom"]
+  }
 }
