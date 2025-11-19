@@ -47,5 +47,4 @@ Thumbs.db
 .next
 out
 
-vite.config.*.timestamp*
-vitest.config.*.timestamp*
+.env.local
